@@ -1,0 +1,23 @@
+﻿using Petfolio.Communication.Responses;
+
+namespace Petfolio.Application.UseCases.Pets.GetAll
+{
+    public class GetAllPetsUseCase
+    {
+        public ResponseAllPetsJson Execute()
+        {
+            return new ResponseAllPetsJson
+            {
+                Pets = new List<ResponseShortPetJson>
+                {
+                    new ResponseShortPetJson
+                    {
+                    Id = 1,
+                    Name = "Max",
+                    Type = Communication.Enums.PetType.Dog
+                    }
+                }
+            };
+        }
+    }
+}
